@@ -51,7 +51,7 @@ transparent pixels' colours, decodes back exactly.
 | i007 | alpha | 57,245 | 739.7 |
 | i008 | grey | 23,193 | 756.5 |
 
-Mean 743.6 points per instance (score 743,625), all 8 answered, deterministic
+Mean 743.6 points per instance (score 743,622), all 8 answered, deterministic
 across two runs. Two freshly drawn generator sets score 746.0 and 755.7 mean,
 so the compressor generalises to unseen draws rather than overfitting the
 practice set. The house baseline (fixed Paeth, zlib level 9, no colour-type
